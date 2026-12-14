@@ -1,0 +1,141 @@
+/* quantity */
+.qty {
+  display: inline-flex;
+  align-items: center;
+  height: 52px;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-pill);
+  background: var(--white);
+  padding-inline: 4px;
+}
+.qty--sm {
+  height: 38px;
+}
+.qty__btn {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  transition: background-color 0.2s;
+}
+.qty--sm .qty__btn {
+  width: 30px;
+  height: 30px;
+}
+.qty__btn:hover:not(:disabled) {
+  background: var(--paper-2);
+}
+.qty__btn:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+.qty__value {
+  min-width: 32px;
+  text-align: center;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+.qty--sm .qty__value {
+  min-width: 24px;
+  font-size: 14px;
+}
+
+/* swatches */
+.swatches {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.swatches--sm {
+  gap: 5px;
+}
+.swatch {
+  position: relative;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 32% 30%, color-mix(in srgb, var(--swatch) 70%, white), var(--swatch) 55%, color-mix(in srgb, var(--swatch) 75%, black));
+  box-shadow:
+    inset 0 0 0 1px rgba(0, 0, 0, 0.12),
+    0 0 0 2px var(--paper),
+    0 0 0 3px transparent;
+  transition: box-shadow 0.25s var(--ease), transform 0.25s var(--ease);
+}
+button.swatch:hover {
+  transform: scale(1.08);
+}
+.swatch.is-selected {
+  box-shadow:
+    inset 0 0 0 1px rgba(0, 0, 0, 0.12),
+    0 0 0 3px var(--paper),
+    0 0 0 4.5px var(--ink);
+}
+.swatch.is-out::after {
+  content: '';
+  position: absolute;
+  inset: 50% -2px auto;
+  height: 1.5px;
+  background: var(--danger);
+  transform: rotate(-45deg);
+}
+.swatches--sm .swatch {
+  width: 12px;
+  height: 12px;
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.15);
+}
+
+/* rating */
+.rating {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+}
+.rating__stars {
+  display: inline-flex;
+  gap: 1px;
+  color: var(--paper-3);
+  position: relative;
+}
+.rating__stars::after {
+  content: '';
+}
+.rating__stars .icon {
+  color: var(--ink);
+}
+.rating__star {
+  color: var(--ink);
+}
+.rating__value {
+  font-weight: 600;
+}
+.rating__count {
+  color: var(--muted);
+}
+
+/* price */
+.price {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 8px;
+  font-variant-numeric: tabular-nums;
+}
+.price__current {
+  font-weight: 600;
+}
+.price__current.is-sale {
+  color: var(--accent);
+}
+.price__compare {
+  color: var(--muted-2);
+  font-size: 0.86em;
+}
+.price--lg .price__current {
+  font-size: 28px;
+  font-family: var(--font-display);
+  letter-spacing: -0.02em;
+}
+.price--sm {
+  font-size: 14px;
+}
