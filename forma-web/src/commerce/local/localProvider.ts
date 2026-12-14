@@ -12,14 +12,20 @@ import { filterProducts } from '../query';
 const ORDERS_KEY = 'forma.orders.v1';
 const REQUESTS_KEY = 'forma.custom-requests.v1';
 
+// In-memory mirror so the demo still works when storage is unavailable.
+const memory = new Map<string, unknown[]>();
+
 const read = <T>(key: string): T[] => {
   try {
-    return JSON.parse(localStorage.getItem(key) ?? '[]') as T[];
+    const raw = localStorage.getItem(key);
+    if (raw !== null) return JSON.parse(raw) as T[];
   } catch {
-    return [];
+    /* fall back to memory */
   }
+  return (memory.get(key) as T[] | undefined) ?? [];
 };
 const write = <T>(key: string, value: T[]) => {
+  memory.set(key, value);
   try {
     localStorage.setItem(key, JSON.stringify(value));
   } catch {

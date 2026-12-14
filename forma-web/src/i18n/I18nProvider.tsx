@@ -25,8 +25,12 @@ const I18nContext = createContext<I18nValue | null>(null);
 
 const initialLocale = (): Locale => {
   if (typeof window === 'undefined') return 'en';
-  const stored = localStorage.getItem(STORAGE_KEY);
-  if (stored === 'en' || stored === 'he') return stored;
+  try {
+    const stored = localStorage.getItem(STORAGE_KEY);
+    if (stored === 'en' || stored === 'he') return stored;
+  } catch {
+    /* storage unavailable (sandboxed frame / private mode) */
+  }
   return navigator.language?.startsWith('he') ? 'he' : 'en';
 };
 
