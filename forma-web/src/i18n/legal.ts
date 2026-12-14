@@ -137,8 +137,8 @@ export const LEGAL: Record<LegalSlug, LegalDoc> = {
       ]),
       s('Damaged parcels', 'חבילות פגומות', [
         [
-          'If your order arrives damaged, contact us within 7 days with a photo and we will reprint and resend it at no cost.',
-          'אם ההזמנה הגיעה פגומה, פנו אלינו תוך 7 ימים עם תמונה ונדפיס ונשלח אותה מחדש ללא עלות.',
+          'If your order arrives damaged, contact us within 5 days of delivery with a photo. Each case is reviewed individually.',
+          'אם ההזמנה הגיעה פגומה, פנו אלינו תוך 5 ימים ממועד המסירה עם תמונה. כל פנייה נבדקת לגופה.',
         ],
       ]),
     ],
@@ -152,8 +152,8 @@ export const LEGAL: Record<LegalSlug, LegalDoc> = {
     sections: [
       s('Standard items', 'מוצרים סטנדרטיים', [
         [
-          'Unused standard items may be returned within 30 days of delivery in their original packaging. Refunds are issued to the original payment method within 14 days of receiving the return.',
-          'ניתן להחזיר מוצרים סטנדרטיים שלא נעשה בהם שימוש תוך 30 יום ממועד המסירה באריזתם המקורית. ההחזר יינתן לאמצעי התשלום המקורי תוך 14 יום מקבלת ההחזרה.',
+          'Unused standard items may be returned within 5 days of delivery in their original packaging. Refunds are issued to the original payment method within 14 days of receiving the return.',
+          'ניתן להחזיר מוצרים סטנדרטיים שלא נעשה בהם שימוש תוך 5 ימים ממועד המסירה באריזתם המקורית. ההחזר יינתן לאמצעי התשלום המקורי תוך 14 יום מקבלת ההחזרה.',
         ],
       ]),
       s('Personalised & custom items', 'מוצרים מותאמים אישית ובהזמנה', [
@@ -168,10 +168,10 @@ export const LEGAL: Record<LegalSlug, LegalDoc> = {
           'בהתאם לחוק הגנת הצרכן, ניתן לבטל עסקת מכר מרחוק תוך 14 יום; ייתכן שיחולו דמי ביטול של עד 5% או ₪100, הנמוך מביניהם.',
         ],
       ]),
-      s('Lifetime print guarantee', 'אחריות הדפסה לכל החיים', [
+      s('Product durability', 'עמידות המוצרים', [
         [
-          'If any FORMA object suffers layer delamination under normal use, we will reprint it free of charge for as long as you own it.',
-          'אם באובייקט של FORMA מתרחשת היפרדות שכבות בשימוש רגיל, נדפיס אותו מחדש ללא עלות כל עוד הוא בבעלותכם.',
+          '3D-printed objects are made of plastic and may wear, fade, bend or break over time, especially with heat, sunlight or heavy use. We do not guarantee the lifespan of any product beyond what applicable law requires.',
+          'מוצרים בהדפסת תלת-ממד עשויים מפלסטיק ועלולים להישחק, לדהות, להתעקם או להישבר עם הזמן, במיוחד בחום, בשמש או בשימוש אינטנסיבי. איננו מתחייבים לאורך חיים של מוצר מעבר למה שהדין מחייב.',
         ],
       ]),
     ],

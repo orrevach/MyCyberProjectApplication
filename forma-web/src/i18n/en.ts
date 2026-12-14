@@ -68,8 +68,8 @@ const en = {
     trust: [
       { title: 'Printed to order', text: 'Zero waste stock' },
       { title: 'Free shipping', text: 'On orders over {amount}' },
-      { title: '30-day returns', text: 'On standard items' },
-      { title: 'Lifetime print guarantee', text: 'Layer delamination covered' },
+      { title: '5-day returns', text: 'Unused standard items' },
+      { title: 'Checked by hand', text: 'Before every shipment' },
     ],
   },
   shop: {
@@ -106,11 +106,11 @@ const en = {
     reviews: '{count} reviews',
     save: 'Save {amount}',
     from: 'From',
-    shipsIn: 'Ships in 1–2 business days',
-    madeToOrderShips: 'Made to order · ships in 3–5 business days',
+    shipsIn: 'Usually ships in 1–2 business days',
+    madeToOrderShips: 'Made to order · usually ships in 3–5 business days',
     freeShipping: 'Free shipping over {amount}',
-    returns: '30-day returns on standard items',
-    guarantee: 'Lifetime print guarantee',
+    returns: 'Returns within 5 days on unused standard items',
+    guarantee: 'Inspected by hand before shipping',
     notFound: 'Product not found',
     notFoundText: 'The product you’re looking for may have been moved or no longer exists.',
     backToShop: 'Back to shop',
@@ -220,7 +220,7 @@ const en = {
     eyebrow: 'Custom 3D printing',
     title: 'Bring your idea into form.',
     subtitle:
-      'Describe what you need and our engineers will reply with a design concept, material recommendation and quote within one business day.',
+      'Describe what you need and our engineers will reply with a design concept, material recommendation and quote.',
     formTitle: 'Request a quote',
     name: 'Full name',
     email: 'Email',
@@ -251,7 +251,7 @@ const en = {
     submitting: 'Sending…',
     successTitle: 'Request received',
     successText:
-      'Thanks, {name}. Your demo request {id} has been logged. In a live store our team would reply to {email} within one business day.',
+      'Thanks, {name}. Your demo request {id} has been logged. In a live store our team would reply to {email}.',
     another: 'Submit another request',
     required: 'Required',
     minLength: 'Please add a little more detail (20+ characters)',
@@ -276,7 +276,7 @@ const en = {
       { title: 'Design first', text: 'Each object starts as a problem worth solving, not a file to print.' },
       { title: 'Made to order', text: 'No overproduction. Your order starts our printers.' },
       { title: 'Better materials', text: 'Plant-based and recycled polymers wherever performance allows.' },
-      { title: 'Built to last', text: 'Covered by our lifetime print guarantee against layer failure.' },
+      { title: 'Checked by hand', text: 'Every object is inspected before it leaves the studio.' },
     ],
   },
   legal: {

@@ -16,13 +16,20 @@ export function Layout() {
   const { pathname } = useLocation();
   return (
     <>
-      <a href="#main" className="skip-link">
+      <a
+        href="#main"
+        className="skip-link"
+        onClick={(e) => {
+          e.preventDefault();
+          document.getElementById('main')?.focus();
+        }}
+      >
         Skip to content
       </a>
       <ScrollToTop />
       <Header />
       {/* keyed by path so each page fades in on navigation */}
-      <main id="main" key={pathname} className="page-enter">
+      <main id="main" tabIndex={-1} key={pathname} className="page-enter">
         <Outlet />
       </main>
       <Footer />

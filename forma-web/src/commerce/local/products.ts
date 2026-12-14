@@ -196,12 +196,12 @@ const DEFS: Def[] = [
     en: [
       'Slate Card Wallet',
       'Minimal flexible card sleeve',
-      'Slate holds up to eight cards in a flexible TPU shell that grips firmly and slides out with a thumb push. Thinner than most leather wallets and nearly indestructible.',
+      'Slate holds up to eight cards in a flexible TPU shell that grips firmly and slides out with a thumb push. Thinner than most leather wallets.',
     ],
     he: [
       'ארנק כרטיסים סלייט',
       'שרוול כרטיסים גמיש ומינימליסטי',
-      'סלייט מחזיק עד שמונה כרטיסים במעטפת TPU גמישה שאוחזת היטב ומשחררת בדחיפת אגודל. דק יותר מרוב ארנקי העור וכמעט בלתי שביר.',
+      'סלייט מחזיק עד שמונה כרטיסים במעטפת TPU גמישה שאוחזת היטב ומשחררת בדחיפת אגודל. דק יותר מרוב ארנקי העור.',
     ],
     highlights: [
       ['Holds 1–8 cards', 'מחזיק 1–8 כרטיסים'],
@@ -497,12 +497,12 @@ const DEFS: Def[] = [
     en: [
       'Clip Cable Keeper',
       'Desk-edge cable organizer, 4 slots',
-      'Four flexible slots hold charging cables at the edge of your desk so they never slip to the floor again. Adhesive-free clamp fits desks 10–40 mm thick.',
+      'Four flexible slots hold charging cables at the edge of your desk so they stay within reach. Adhesive-free clamp fits desks 10–40 mm thick.',
     ],
     he: [
       'מחזיק כבלים קליפ',
       'מארגן כבלים לקצה השולחן, 4 חריצים',
-      'ארבעה חריצים גמישים מחזיקים את כבלי הטעינה בקצה השולחן כך שהם לא ייפלו לרצפה שוב. מהדק ללא דבק מתאים לשולחנות בעובי 10–40 מ״מ.',
+      'ארבעה חריצים גמישים מחזיקים את כבלי הטעינה בקצה השולחן כך שהם נשארים בהישג יד. מהדק ללא דבק מתאים לשולחנות בעובי 10–40 מ״מ.',
     ],
     highlights: [
       ['4 cable slots', '4 חריצי כבלים'],
@@ -724,7 +724,7 @@ const DEFS: Def[] = [
     ],
     highlights: [
       ['Hidden drainage tray', 'מגש ניקוז נסתר'],
-      ['UV-stable PETG', 'PETG עמיד ל-UV'],
+      ['PETG plastic', 'פלסטיק PETG'],
       ['Indoor & balcony', 'לפנים ולמרפסת'],
     ],
     price: 89,
@@ -947,7 +947,7 @@ const DEFS: Def[] = [
     highlights: [
       ['Two copies included', 'כולל שני עותקים'],
       ['3D model file included', 'כולל קובץ מודל תלת-ממדי'],
-      ['Fit guarantee', 'אחריות התאמה'],
+      ['Test-fitted before shipping', 'נבדק התאמה לפני משלוח'],
     ],
     price: 119,
     colors: ['obsidian', 'graphite', 'arctic'],

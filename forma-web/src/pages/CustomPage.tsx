@@ -66,7 +66,7 @@ export function CustomPage() {
     });
     setSending(false);
     setResult(req);
-    window.scrollTo({ top: document.getElementById('custom-form')?.offsetTop ?? 0, behavior: 'smooth' });
+    document.getElementById('custom-form')?.scrollIntoView({ behavior: 'smooth' });
   };
 
   const reset = () => {
@@ -89,9 +89,13 @@ export function CustomPage() {
             <p className="eyebrow">{d.custom.eyebrow}</p>
             <h1 className="display-1 custom-hero__title">{d.custom.title}</h1>
             <p className="lead">{d.custom.subtitle}</p>
-            <a href="#custom-form" className="btn btn--accent btn--lg">
+            <button
+              type="button"
+              className="btn btn--accent btn--lg"
+              onClick={() => document.getElementById('custom-form')?.scrollIntoView({ behavior: 'smooth' })}
+            >
               {d.custom.formTitle} <Icon name="arrow" size={18} />
-            </a>
+            </button>
           </div>
           <div className="custom-hero__art" aria-hidden="true">
             <div className="custom-hero__ring" />
